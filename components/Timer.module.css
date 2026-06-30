@@ -1,0 +1,43 @@
+.timer {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 1rem;
+  font-weight: 700;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border);
+  font-variant-numeric: tabular-nums;
+  transition: color 0.3s, border-color 0.3s, background 0.3s;
+}
+
+.ok {
+  color: var(--timer-ok);
+}
+
+.warning {
+  color: var(--timer-warning);
+  border-color: rgba(245, 158, 11, 0.35);
+  background: var(--warning-bg);
+}
+
+.danger {
+  color: var(--timer-danger);
+  border-color: rgba(239, 68, 68, 0.35);
+  background: var(--error-bg);
+  animation: pulse 0.8s ease infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
+}
+
+.icon {
+  font-size: 0.9rem;
+}
+
+.label {
+  letter-spacing: 0.04em;
+}

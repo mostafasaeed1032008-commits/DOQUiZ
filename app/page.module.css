@@ -1,0 +1,64 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(155px, 1fr));
+  gap: 12px;
+  padding: 16px;
+}
+
+.catCard {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: border-color 0.2s, transform 0.18s;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.catCard:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.catTop {
+  padding: 16px 12px 12px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  background: var(--bg-tertiary);
+}
+
+.catIcon {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.catMenu {
+  display: flex;
+  gap: 2px;
+  opacity: 0;
+  transition: opacity 0.18s;
+}
+
+.catCard:hover .catMenu {
+  opacity: 1;
+}
+
+.catBody {
+  padding: 10px 12px 14px;
+  flex: 1;
+}
+
+.catName {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+  line-height: 1.3;
+}
+
+.catMeta {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
